@@ -17,6 +17,15 @@ const today = new Date();
 		<p class="copyright">
 			&copy; {today.getFullYear()} {SITE_TITLE}. All rights reserved.
 		</p>
+		<p class="api-credit">
+			<a href="https://webservice.rakuten.co.jp/" target="_blank" rel="nofollow noopener noreferrer">
+				Supported by Rakuten Developers
+			</a>
+			<span> / </span>
+			<a href="https://developer.yahoo.co.jp/sitemap/" target="_blank" rel="nofollow noopener noreferrer">
+				Web Services by Yahoo! JAPAN
+			</a>
+		</p>
 	</div>
 </footer>
 <style>
@@ -57,5 +66,16 @@ const today = new Date();
 		margin: 0;
 		font-size: 0.78rem;
 		color: #94a3b8;
+	}
+	.api-credit {
+		margin: 0.45rem 0 0;
+		font-size: 0.72rem;
+	}
+	.api-credit a {
+		color: #94a3b8;
+		text-decoration: none;
+	}
+	.api-credit a:hover {
+		text-decoration: underline;
 	}
 </style>
