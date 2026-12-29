@@ -1,5 +1,4 @@
 ---
-import { Image } from 'astro:assets';
 import { getCollection } from 'astro:content';
 import BaseHead from '../../components/BaseHead.astro';
 import Footer from '../../components/Footer.astro';
@@ -7,105 +6,114 @@ import FormattedDate from '../../components/FormattedDate.astro';
 import Header from '../../components/Header.astro';
 import { SITE_DESCRIPTION, SITE_TITLE } from '../../consts';
 
-const posts = (await getCollection('blog')).sort(
-	(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
-);
+const posts = (await getCollection('blog'))
+	.filter((p) => !p.data.draft)
+	.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="ja">
 	<head>
-		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+		<BaseHead title={`記事一覧 | ${SITE_TITLE}`} description={SITE_DESCRIPTION} />
 		<style>
-			main {
-				width: 960px;
+			h1 {
+				font-size: 1.65rem;
+				margin-bottom: 1.5rem;
 			}
-			ul {
-				display: flex;
-				flex-wrap: wrap;
-				gap: 2rem;
-				list-style-type: none;
-				margin: 0;
+			.post-grid {
+				display: grid;
+				grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+				gap: 1.5rem;
+				list-style: none;
 				padding: 0;
-			}
-			ul li {
-				width: calc(50% - 1rem);
-			}
-			ul li * {
-				text-decoration: none;
-				transition: 0.2s ease;
-			}
-			ul li:first-child {
-				width: 100%;
-				margin-bottom: 1rem;
-				text-align: center;
-			}
-			ul li:first-child img {
-				width: 100%;
-			}
-			ul li:first-child .title {
-				font-size: 2.369rem;
-			}
-			ul li img {
-				margin-bottom: 0.5rem;
-				border-radius: 12px;
-			}
-			ul li a {
-				display: block;
-			}
-			.title {
 				margin: 0;
-				color: rgb(var(--black));
-				line-height: 1;
 			}
-			.date {
-				margin: 0;
-				color: rgb(var(--gray));
+			.post-card {
+				border: 1px solid #e2e8f0;
+				border-radius: 16px;
+				overflow: hidden;
+				background: #ffffff;
+				transition: transform 0.18s ease, box-shadow 0.18s ease;
 			}
-			ul li a:hover h4,
-			ul li a:hover .date {
-				color: rgb(var(--accent));
-			}
-			ul a:hover img {
+			.post-card:hover {
+				transform: translateY(-2px);
 				box-shadow: var(--box-shadow);
 			}
-			@media (max-width: 720px) {
-				ul {
-					gap: 0.5em;
-				}
-				ul li {
-					width: 100%;
-					text-align: center;
-				}
-				ul li:first-child {
-					margin-bottom: 0;
-				}
-				ul li:first-child .title {
-					font-size: 1.563em;
-				}
+			.post-card a {
+				display: block;
+				text-decoration: none;
+				color: inherit;
+			}
+			.card-thumb {
+				aspect-ratio: 16 / 9;
+				background: #f1f5f9;
+				overflow: hidden;
+			}
+			.card-thumb img {
+				width: 100%;
+				height: 100%;
+				object-fit: cover;
+				border-radius: 0;
+			}
+			.card-body {
+				padding: 1rem 1.1rem 1.25rem;
+			}
+			.card-date {
+				font-size: 0.78rem;
+				color: #64748b;
+				margin: 0 0 0.35rem;
+			}
+			.card-title {
+				font-size: 1.02rem;
+				line-height: 1.45;
+				margin: 0 0 0.5rem;
+				color: #0f172a;
+			}
+			.card-desc {
+				font-size: 0.85rem;
+				color: #475569;
+				margin: 0;
+			}
+			.empty-state {
+				padding: 2.5rem 1.5rem;
+				border-radius: 16px;
+				border: 1px dashed #cbd5e1;
+				background: #f8fafc;
+				text-align: center;
+				color: #475569;
 			}
 		</style>
 	</head>
 	<body>
 		<Header />
 		<main>
-			<section>
-				<ul>
+			<h1>記事一覧</h1>
+			{posts.length === 0 ? (
+				<div class="empty-state">
+					<p>まだ公開済みの記事はありません。最初の記事を準備中です。</p>
+				</div>
+			) : (
+				<ul class="post-grid">
 					{posts.map((post) => (
-						<li>
+						<li class="post-card">
 							<a href={`/blog/${post.id}/`}>
 								{post.data.heroImage && (
-									<Image width={720} height={360} src={post.data.heroImage} alt="" />
+									<div class="card-thumb">
+										<img src={post.data.heroImage} alt={post.data.title} loading="lazy" />
+									</div>
 								)}
-								<h4 class="title">{post.data.title}</h4>
-								<p class="date">
-									<FormattedDate date={post.data.pubDate} />
-								</p>
+								<div class="card-body">
+									<p class="card-date">
+										<FormattedDate date={post.data.pubDate} />
+									</p>
+									<h2 class="card-title">{post.data.title}</h2>
+									<p class="card-desc">{post.data.description}</p>
+								</div>
 							</a>
 						</li>
 					))}
 				</ul>
-			</section>
+			)}
 		</main>
 		<Footer />
 	</body>

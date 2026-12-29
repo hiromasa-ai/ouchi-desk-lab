@@ -1,56 +1,107 @@
 ---
-import { Image } from 'astro:assets';
 import type { CollectionEntry } from 'astro:content';
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import FormattedDate from '../components/FormattedDate.astro';
 import Header from '../components/Header.astro';
+import { SITE_TITLE } from '../consts';
 
 type Props = CollectionEntry<'blog'>['data'];
 
-const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
+const {
+	title,
+	description,
+	pubDate,
+	updatedDate,
+	heroImage,
+	category,
+	tags = [],
+	prDisclosure = true,
+} = Astro.props;
 ---
 
-<html lang="en">
+<!doctype html>
+<html lang="ja">
 	<head>
-		<BaseHead title={title} description={description} />
+		<BaseHead
+			title={`${title} | ${SITE_TITLE}`}
+			description={description}
+			image={heroImage}
+		/>
 		<style>
-			main {
-				width: calc(100% - 2em);
-				max-width: 100%;
-				margin: 0;
+			article {
+				max-width: 780px;
+				margin: 0 auto;
+			}
+			.pr-banner {
+				display: inline-flex;
+				align-items: center;
+				gap: 0.45rem;
+				padding: 0.35rem 0.75rem;
+				margin-bottom: 1rem;
+				border-radius: 999px;
+				background: #f1f5f9;
+				color: #475569;
+				font-size: 0.78rem;
+				font-weight: 600;
+			}
+			.pr-tag {
+				background: #0f172a;
+				color: #ffffff;
+				padding: 0.1rem 0.45rem;
+				border-radius: 4px;
+				font-size: 0.72rem;
+				font-weight: 800;
+			}
+			.article-header {
+				margin-bottom: 1.5rem;
+			}
+			.meta-row {
+				display: flex;
+				flex-wrap: wrap;
+				align-items: center;
+				gap: 0.75rem;
+				font-size: 0.85rem;
+				color: #64748b;
+				margin-bottom: 0.65rem;
+			}
+			.category-pill {
+				background: #ccfbf1;
+				color: #115e59;
+				padding: 0.15rem 0.65rem;
+				border-radius: 999px;
+				font-size: 0.76rem;
+				font-weight: 700;
+			}
+			.article-header h1 {
+				font-size: clamp(1.55rem, 3.2vw, 2.1rem);
+				line-height: 1.35;
+				margin: 0 0 0.75rem;
 			}
 			.hero-image {
-				width: 100%;
+				margin: 1.25rem 0 2rem;
 			}
 			.hero-image img {
 				display: block;
-				margin: 0 auto;
-				border-radius: 12px;
+				width: 100%;
+				border-radius: 14px;
 				box-shadow: var(--box-shadow);
 			}
-			.prose {
-				width: 720px;
-				max-width: calc(100% - 2em);
-				margin: auto;
-				padding: 1em;
-				color: rgb(var(--gray-dark));
+			.tag-list {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 0.4rem;
+				margin-top: 2rem;
+				padding-top: 1.25rem;
+				border-top: 1px solid #e2e8f0;
 			}
-			.title {
-				margin-bottom: 1em;
-				padding: 1em 0;
-				text-align: center;
-				line-height: 1;
-			}
-			.title h1 {
-				margin: 0 0 0.5em 0;
-			}
-			.date {
-				margin-bottom: 0.5em;
-				color: rgb(var(--gray));
-			}
-			.last-updated-on {
-				font-style: italic;
+			.tag-chip {
+				background: #f8fafc;
+				border: 1px solid #e2e8f0;
+				color: #475569;
+				padding: 0.2rem 0.65rem;
+				border-radius: 999px;
+				font-size: 0.78rem;
 			}
 		</style>
 	</head>
@@ -59,24 +110,40 @@ const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
 		<Header />
 		<main>
 			<article>
-				<div class="hero-image">
-					{heroImage && <Image width={1020} height={510} src={heroImage} alt="" />}
-				</div>
-				<div class="prose">
-					<div class="title">
-						<div class="date">
-							<FormattedDate date={pubDate} />
-							{updatedDate && (
-								<div class="last-updated-on">
-									Last updated on <FormattedDate date={updatedDate} />
-								</div>
-							)}
+				<div class="article-header">
+					{prDisclosure && (
+						<div class="pr-banner">
+							<span class="pr-tag">PR</span>
+							<span>本記事にはアフィリエイト広告が含まれています</span>
 						</div>
-						<h1>{title}</h1>
-						<hr />
+					)}
+					<div class="meta-row">
+						{category && <span class="category-pill">{category}</span>}
+						<span>公開: <FormattedDate date={pubDate} /></span>
+						{updatedDate && (
+							<span>更新: <FormattedDate date={updatedDate} /></span>
+						)}
 					</div>
+					<h1>{title}</h1>
+				</div>
+
+				{heroImage && (
+					<div class="hero-image">
+						<img src={heroImage} alt={title} loading="eager" />
+					</div>
+				)}
+
+				<div class="prose">
 					<slot />
 				</div>
+
+				{tags.length > 0 && (
+					<div class="tag-list">
+						{tags.map((tag) => (
+							<span class="tag-chip">#{tag}</span>
+						))}
+					</div>
+				)}
 			</article>
 		</main>
 		<Footer />
