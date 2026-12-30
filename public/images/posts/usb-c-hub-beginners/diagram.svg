@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480" role="img" aria-label="【初心者向け】USB-Cハブの選び方 のポイント図解">
+  <rect width="960" height="480" rx="22" fill="#f1f5f9" />
+  <rect x="0" y="0" width="960" height="88" rx="22" fill="#0f172a" />
+  <rect x="0" y="64" width="960" height="24" fill="#0f172a" />
+  <text x="44" y="38" fill="#5eead4" font-size="14" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif">ARTICLE SUMMARY / この記事でわかること</text>
+  <text x="44" y="70" fill="#f8fafc" font-size="22" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">【初心者向け】USB-Cハブの選び方</text>
+
+  <g>
+    <rect x="44" y="112" width="428" height="108" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" />
+    <rect x="58" y="126" width="66" height="24" rx="12" fill="#0f766e" />
+    <text x="91" y="142" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif">01</text>
+    <text x="136" y="144" fill="#0f172a" font-size="15.5" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">USB-Cハブとは？必要なケースを整理</text>
+    <text x="62" y="204" fill="#475569" font-size="13" font-weight="500" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">ノートPCの端子不足を手軽に補える・ドッキン…</text>
+  </g>
+  <g>
+    <rect x="488" y="112" width="428" height="108" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" />
+    <rect x="502" y="126" width="66" height="24" rx="12" fill="#0f766e" />
+    <text x="535" y="142" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif">02</text>
+    <text x="580" y="144" fill="#0f172a" font-size="15.5" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">初心者が確認すべき5つの選び方</text>
+    <text x="506" y="204" fill="#475569" font-size="13" font-weight="500" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">必要なポートの種類と数をリストアップする…</text>
+  </g>
+  <g>
+    <rect x="44" y="234" width="428" height="108" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" />
+    <rect x="58" y="248" width="66" height="24" rx="12" fill="#0f766e" />
+    <text x="91" y="264" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif">03</text>
+    <text x="136" y="266" fill="#0f172a" font-size="15.5" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">購入前に確認したいPC側の注意点</text>
+    <text x="62" y="326" fill="#475569" font-size="13" font-weight="500" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">PCのUSB-Cが映像出力や充電に対応しているか…</text>
+  </g>
+  <g>
+    <rect x="488" y="234" width="428" height="108" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" />
+    <rect x="502" y="248" width="66" height="24" rx="12" fill="#0f766e" />
+    <text x="535" y="264" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif">04</text>
+    <text x="580" y="266" fill="#0f172a" font-size="15.5" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">用途別・定番USB-Cハブの特徴比較</text>
+    <text x="506" y="326" fill="#475569" font-size="13" font-weight="500" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">迷ったら選びたいバランス重視の定番タイプ…</text>
+  </g>
+  <g>
+    <rect x="44" y="356" width="428" height="108" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" />
+    <rect x="58" y="370" width="66" height="24" rx="12" fill="#0f766e" />
+    <text x="91" y="386" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif">05</text>
+    <text x="136" y="388" fill="#0f172a" font-size="15.5" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">よくある疑問とトラブル対処法</text>
+    <text x="62" y="448" fill="#475569" font-size="13" font-weight="500" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">HDMIで画面が映らないときの確認ポイント…</text>
+  </g>
+</svg>
