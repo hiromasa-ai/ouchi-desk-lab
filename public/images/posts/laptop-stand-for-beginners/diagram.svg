@@ -1,49 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480" role="img" aria-label="ノートPCスタンドの選び方と人気タイプ比較 のポイント図解">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480" role="img" aria-label="ノートPCスタンドの選び方と人気タイプ比較！目線を上げて自… のポイント図解">
   <rect width="960" height="480" rx="22" fill="#f1f5f9" />
   <rect x="0" y="0" width="960" height="88" rx="22" fill="#0f172a" />
   <rect x="0" y="64" width="960" height="24" fill="#0f172a" />
   <text x="44" y="38" fill="#5eead4" font-size="14" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif">ARTICLE SUMMARY / この記事でわかること</text>
-  <text x="44" y="70" fill="#f8fafc" font-size="22" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">ノートPCスタンドの選び方と人気タイプ比較</text>
+  <text x="44" y="70" fill="#f8fafc" font-size="22" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">ノートPCスタンドの選び方と人気タイプ比較！目線を上げて自…</text>
 
   <g>
     <rect x="44" y="112" width="428" height="108" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" />
     <rect x="58" y="126" width="66" height="24" rx="12" fill="#0f766e" />
     <text x="91" y="142" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif">01</text>
-    <text x="136" y="144" fill="#0f172a" font-size="15.5" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">ノートPCスタンドを導入する</text>
-    <text x="136" y="168" fill="#0f172a" font-size="15.5" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">メリットと知っておきたい注意点</text>
-    <text x="62" y="204" fill="#475569" font-size="13" font-weight="500" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">目線が上がって作業姿勢を整えやすくなる…</text>
+    <text x="136" y="144" fill="#0f172a" font-size="15.5" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">ノートPCスタンドを使うメリットと</text>
+    <text x="136" y="168" fill="#0f172a" font-size="15.5" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">注意点</text>
+    <text x="62" y="204" fill="#475569" font-size="13" font-weight="500" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">目線が上がり作業姿勢を見直しやすくなる…</text>
   </g>
   <g>
     <rect x="488" y="112" width="428" height="108" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" />
     <rect x="502" y="126" width="66" height="24" rx="12" fill="#0f766e" />
     <text x="535" y="142" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif">02</text>
-    <text x="580" y="144" fill="#0f172a" font-size="15.5" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">失敗しないノートPCスタンドの選び方</text>
-    <text x="580" y="168" fill="#0f172a" font-size="15.5" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">5つのポイント</text>
-    <text x="506" y="204" fill="#475569" font-size="13" font-weight="500" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">1. 利用シーンに合う設置タイプで選ぶ・2. 高…</text>
+    <text x="580" y="144" fill="#0f172a" font-size="15.5" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">人気タイプ4種類の特徴を比較</text>
+    <text x="506" y="204" fill="#475569" font-size="13" font-weight="500" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">安定感重視の据え置き式（台座型）・持ち運び…</text>
   </g>
   <g>
     <rect x="44" y="234" width="428" height="108" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" />
     <rect x="58" y="248" width="66" height="24" rx="12" fill="#0f766e" />
     <text x="91" y="264" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif">03</text>
-    <text x="136" y="266" fill="#0f172a" font-size="15.5" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">人気タイプ別比較！折りたたみ式・</text>
-    <text x="136" y="290" fill="#0f172a" font-size="15.5" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">据え置き式・貼り付け式の違い</text>
-    <text x="62" y="326" fill="#475569" font-size="13" font-weight="500" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">折りたたみ式（持ち運び・省スペース重視）の…</text>
+    <text x="136" y="266" fill="#0f172a" font-size="15.5" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">失敗しないノートPCスタンドの選び方</text>
+    <text x="62" y="326" fill="#475569" font-size="13" font-weight="500" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">対応サイズと耐荷重を必ず確認する・高さと…</text>
   </g>
   <g>
     <rect x="488" y="234" width="428" height="108" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" />
     <rect x="502" y="248" width="66" height="24" rx="12" fill="#0f766e" />
     <text x="535" y="264" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif">04</text>
-    <text x="580" y="266" fill="#0f172a" font-size="15.5" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">用途別おすすめノートPCスタンドの</text>
-    <text x="580" y="290" fill="#0f172a" font-size="15.5" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">選び方と定番モデル比較</text>
-    <text x="506" y="326" fill="#475569" font-size="13" font-weight="500" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">自宅デスクにしっかり固定したい人向け…</text>
+    <text x="580" y="266" fill="#0f172a" font-size="15.5" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">利用シーン別のタイプ選びの目安</text>
+    <text x="506" y="326" fill="#475569" font-size="13" font-weight="500" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">自宅の固定デスクで長時間作業する人・家の中…</text>
   </g>
   <g>
     <rect x="44" y="356" width="428" height="108" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" />
     <rect x="58" y="370" width="66" height="24" rx="12" fill="#0f766e" />
     <text x="91" y="386" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', sans-serif">05</text>
     <text x="136" y="388" fill="#0f172a" font-size="15.5" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">ノートPCスタンドに関するよくある</text>
-    <text x="136" y="412" fill="#0f172a" font-size="15.5" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">質問（Q&amp;A）</text>
-    <text x="62" y="448" fill="#475569" font-size="13" font-weight="500" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">スタンドを使うとタイピング時に画面が揺れま…</text>
+    <text x="136" y="412" fill="#0f172a" font-size="15.5" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">質問</text>
+    <text x="62" y="448" fill="#475569" font-size="13" font-weight="500" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">外付けキーボードは必ず必要？・PCが滑り落ち…</text>
   </g>
 </svg>
