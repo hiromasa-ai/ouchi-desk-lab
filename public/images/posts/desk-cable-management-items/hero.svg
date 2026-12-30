@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="ごちゃつくデスク配線をスッキリ！初心者向けケーブル整理グッズの選び方">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="55%" stop-color="#134e4a" />
+      <stop offset="100%" stop-color="#0f766e" />
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2dd4bf" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bgGrad)" />
+  <circle cx="1060" cy="110" r="210" fill="#14b8a6" opacity="0.14" />
+  <circle cx="1120" cy="540" r="250" fill="#38bdf8" opacity="0.12" />
+  <rect x="44" y="44" width="1112" height="542" rx="28" fill="#0f172a" fill-opacity="0.35" stroke="#5eead4" stroke-opacity="0.24" stroke-width="2" />
+
+  <rect x="88" y="96" width="380" height="44" rx="22" fill="#14b8a6" fill-opacity="0.22" stroke="#5eead4" stroke-opacity="0.55" />
+  <text x="112" y="125" fill="#99f6e4" font-size="20" font-weight="700" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">デスク環境・おうち快適グッズ</text>
+
+  <text x="88" y="245" fill="#f8fafc" font-size="48" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">ごちゃつくデスク配線をスッキリ！</text>
+  <text x="88" y="313" fill="#f8fafc" font-size="48" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">初心者向けケーブル整理グッズの</text>
+  <text x="88" y="381" fill="#f8fafc" font-size="48" font-weight="800" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">選び方</text>
+
+  <rect x="88" y="468" width="140" height="6" rx="3" fill="url(#accentBar)" />
+
+  <text x="88" y="532" fill="#cbd5e1" font-size="24" font-weight="700" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">快適おうちデスク道具ラボ</text>
+  <text x="1112" y="532" text-anchor="end" fill="#94a3b8" font-size="20" font-weight="600" font-family="'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif">GUIDE / デスク 配線 整理 グッズ 初心者</text>
+</svg>
